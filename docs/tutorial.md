@@ -4,7 +4,7 @@
  
 April 29, 2017
 
-[![Travis_logo](/images/TravisCIBig.png "Travis Continuous Integration (CI)"){: style="height:150px"}](https://travis-ci.org/) [![cpp_logo](/images/cpp_logo.png "C++ programming language"){: style="height:150px"}](https://isocpp.org/)
+[![Travis_logo](images/TravisCIBig.png "Travis Continuous Integration (CI)"){: style="height:150px"}](https://travis-ci.org/) [![cpp_logo](images/cpp_logo.png "C++ programming language"){: style="height:150px"}](https://isocpp.org/)
 
 ## Introduction
 
@@ -14,13 +14,13 @@ This is a Travis C++ tutorial, version 0.4.
 
 This tutorial is licensed under Creative Commons license 4.0.
 
-[![CC-BY-SA_icon](/images/CC-BY-SA_icon.png "Attribution 4.0 International (CC BY 4.0)"){: style="width:150px"}](https://creativecommons.org/licenses/by/4.0/)
+[![CC-BY-SA_icon](images/CC-BY-SA_icon.png "Attribution 4.0 International (CC BY 4.0)"){: style="width:150px"}](https://creativecommons.org/licenses/by/4.0/)
 
 Figure 1: Creative Commons license 4.0
 
 All C++ code is licensed under GPL 3.0.
 
-[![gplv3_logo](/images/gplv3.png "version 3 of the GNU General Public License"){: style="width:150px"}](https://www.gnu.org/licenses/gpl-3.0.en.html)
+[![gplv3_logo](images/gplv3.png "version 3 of the GNU General Public License"){: style="width:150px"}](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 Figure 2: GPL 3.0
 
@@ -91,7 +91,7 @@ This chapter shows how to:
 
 **What is GitHub?** GitHub is a site that creates websites around projects. It is said to host these projects. Each project contains at least one, but usually multiple files. These files can be put on your own hard disc, USB stick, or other storage devices. They could also be put at a central place, which is called a repository, so potentially others can also access these. GitHub is such a file repository. GitHub also keeps track of the history of the project, which is also called version control. GitHub uses git as a version control software. In short: GitHub hosts git repositories.
 
-![Alt text](/images/GitHubHomepage.png)
+![Alt text](images/GitHubHomepage.png)
 
 Figure 3 shows the GitHub homepage, https://github.com.
 
@@ -99,25 +99,25 @@ Figure 3 shows the GitHub homepage, https://github.com.
 
 From the GitHub homepage, https://github.com (see Figure 3), click the top right button labeled 'Sign up'. This will take you to the 'Join GitHub' page (see Figure 4).
 
-[![Alt text](/images/GitHubJoin.png "GitHub")](https://github.com)
+[![Alt text](images/GitHubJoin.png "GitHub")](https://github.com)
 
 Figure 4: The join GitHub page
 
 Filling this in should be as easy. After Filling this in, you are taken to your GitHub profile page (Figure 5).
 
-![Alt text](/images/GitHubProfile.png)
+![Alt text](images/GitHubProfile.png)
 
 Figure 5: A GitHub profile page
 
 **Creating a repository** From your GitHub profile page (Figure 5), click on the plus ('Create new ...') at the top right, then click 'New repository' (Figure 6).
 
-![Alt text](/images/GitHubCreateRepository.png)
+![Alt text](images/GitHubCreateRepository.png)
 
 Figure 6: Create a GitHub repository
 
 Do check 'Initialize this repository with a README', add a .gitignore with 'C++' and add a licence like 'GPL 3.0'.
 
-![Alt text](/images/GitHubCreateRepository.png)
+![Alt text](images/GitHubCreateRepository.png)
 
 Figure 7: Created a GitHub repository
 
@@ -136,7 +136,7 @@ Figure 8: Multiple versions of main.cpp. git allows to always go back to each ve
 
 **What is git?** git is a version control system. It allows you keep a history of a file its content in time. It is the more convenient alternative of making copies before each modification.
 
-[![git-logo](/images/Git-Logo-2Color.png "Git is a free and open source distributed version control system"){: style="width:200px"}](https://git-scm.com/)
+[![git-logo](images/Git-Logo-2Color.png "Git is a free and open source distributed version control system"){: style="width:200px"}](https://git-scm.com/)
 
 Figure 9: git logo
 
@@ -152,7 +152,7 @@ Replace '[username]' and '[repository]' with your GitHub username and the reposi
 
 **What is Qt Creator?** Qt Creator is a C++ IDE
 
-[![Qt_Creator_logo](/images/Qt_Creator_logo.png "Qt Creator - A Cross-platform IDE for Application Development"){: style="height:150px"}](https://www.qt.io/product/development-tools)
+[![Qt_Creator_logo](images/Qt_Creator_logo.png "Qt Creator - A Cross-platform IDE for Application Development"){: style="height:150px"}](https://www.qt.io/product/development-tools)
 
 Figure 10: Qt creator logo
 
@@ -160,11 +160,6 @@ Figure 10: Qt creator logo
 
 **What is a Qt Creator project file?** A Qt Creator project file contains the information how a Qt Creator project must be built. It commonly has the .pro file extension.
 
-!!! Fail
-
-![Alt text](/images/)
-
-Figure 11: Overview of converting a C++ project to an executable
 
 blockdiag {
     A [shape = circle, label = "a.h"];
@@ -202,7 +197,7 @@ Figure 14: What make does
 
 **What is GCC?** GCC, the GNU Compiler Collection, is a collection of compilers, among other, the C++ compiler called g++.
 
-[![GCC_logo](/images/GNU_Compiler_Collection_logo.png "GCC - the GNU Compiler Collection"){: style="height:150px"}](https://gcc.gnu.org/)
+[![GCC_logo](images/GNU_Compiler_Collection_logo.png "GCC - the GNU Compiler Collection"){: style="height:150px"}](https://gcc.gnu.org/)
 
 Figure 15: GCC logo
 
@@ -654,7 +649,7 @@ In this example, the basic build (chapter 3) is extended by also using the Boost
 
 Boost is a collection of C++ libraries.
 
-[![Boost_logo](/images/Boost_logo.png "boost - C++ source libraries"){: style="width:200px"}](https://www.boost.org/)
+[![Boost_logo](images/Boost_logo.png "boost - C++ source libraries"){: style="width:200px"}](https://www.boost.org/)
 
 Figure 16: Boost logo
 
@@ -743,7 +738,7 @@ In this example, the basic build (chapter 3) is compiled by the clang compiler.
 
 clang is a C++ compiler
 
-[![LLVM_Logo](/images/LLVM_Logo.svg "Clang - a C language family frontend for LLVM"){: style="height:150px"}](https://clang.llvm.org/)
+[![LLVM_Logo](images/LLVM_Logo.svg "Clang - a C language family frontend for LLVM"){: style="height:150px"}](https://clang.llvm.org/)
 
 Figure 17: clang logo
 
@@ -838,14 +833,14 @@ gcov is a tool that works with GCC to analyse code coverage
 
 Codecov works nice with GitHub and give nicer reports
 
-[![Codecov](/images/Codecov.png "GCC - the GNU Compiler Collection"){: style="height:150px"}](https://gcc.gnu.org/)
+[![Codecov](images/Codecov.png "Codecov - code coverage reports"){: style="height:150px"}](https://about.codecov.io/)
 
 Figure 18: Codecov logo
 
 Here is an example of a code coverage report, which is generated by this
 example:
 
-![Codecov_report](../travis_qmake_gcc_cpp98_gcov/travis_qmake_gcc_cpp98_gcov_codecov.png "Codecov report for this build")
+![Codecov_report](images/travis_qmake_gcc_cpp98_gcov_codecov.png "Codecov report for this build")
 
 Figure 19: Codecov report of this build
 
@@ -1116,7 +1111,7 @@ In this example, the basic build (chapter 3) is extended by also using the Qt li
 
 What is Qt? Qt (pronounce 'cute') is a library to create C++ GUI's.
 
-[![Qt_logo_2015](/images/Qt_logo_2015.svg "GCC - the GNU Compiler Collection"){: style="height:150px"}](https://gcc.gnu.org/)
+[![Qt_logo_2015](images/Qt_logo_2015.svg "Qt - cross-platform application framework"){: style="height:150px"}](https://www.qt.io/)
 
 Figure 20: Qt logo
 
@@ -1504,7 +1499,7 @@ In this example, the basic build (chapter 3) is extended by also using the Rcpp 
 
 What is R? R is a programming language.
 
-[![Rlogo](/images/Rlogo.png "R - a free software environment for statistical computing"){: style="width:150px"}](https://www.r-project.org/)
+[![Rlogo](images/Rlogo.png "R - a free software environment for statistical computing"){: style="width:150px"}](https://www.r-project.org/)
 
 Figure 21: R logo
 
@@ -1527,9 +1522,6 @@ do_magic_r.R
 test − do_magic.R
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 22: Venn diagram of the files uses in this build
 
 #### The Travis file
 
@@ -1723,13 +1715,13 @@ The tests call both the R and C++ functions with certain inputs and checks if th
 
 In this example, the basic build (chapter 3) is extended by also using the SFML library. The result will be a simple graphical display as shown in Figure 23:
 
-![SFML_library](../travis_qmake_gcc_cpp98_sfml/travis_qmake_gcc_cpp98_sfml.png "")
+![SFML_library](images/travis_qmake_gcc_cpp98_sfml.png "")
 
 Figure 23: travis_qmake_gcc_cpp98_sfml screenshot
 
 What is SFML? SFML ('Simple and Fast Multimedia Library') is a library intended for 2D game development.
 
-[![SFML Logo](/images/SFML Logo.svg "GCC - the GNU Compiler Collection"){: style="width:200px"}](https://gcc.gnu.org/)
+[![SFML Logo](images/SFML_Logo.svg "SFML - Simple and Fast Multimedia Library"){: style="width:200px"}](https://www.sfml-dev.org/)
 
 Figure 24: SFML logo
 
@@ -1924,17 +1916,13 @@ std : : cout << "Hello world\n" ;
 In this example, the basic build (chapter 3) is extended by also using the Urho3D library.
 What is Urho3D? Urho3D is a library to create C++ 3D games.
 
-[![Urho3D_logo](/images/Urho3D_logo.png "Urho3D - Cross-platform 2D and 3D game engine"){: style="width:200px"}](https://urho3d.github.io/)
+[![Urho3D_logo](images/Urho3D_logo.png "Urho3D - Cross-platform 2D and 3D game engine"){: style="width:200px"}](https://urho3d.github.io/)
 
 Figure 25: Urho3D logo
 
 #### Build overview
 
-The files will work together to create the following 3D world:
-
-[![Tag](image.png "Description"){: style="height=150px"}](https://site.com/)
-
-Figure 26: Screenshot of travis_qmake_gcc_cpp98_urho3d
+The files will work together to create a 3D world.
 
 #### The Travis file
 
@@ -2029,7 +2017,7 @@ In this example, the basic build (chapter 3) is extended by also using the Wt li
 
 What is Wt? Wt (pronounce 'witty') is a library to create C++ websites.
 
-[![WtLogo](/images/WtLogo.png "Wt - web GUI library in modern C++"){: style="width:150px"}](https://www.webtoolkit.eu/wt)
+[![WtLogo](images/WtLogo.png "Wt - web GUI library in modern C++"){: style="width:150px"}](https://www.webtoolkit.eu/wt)
 
 Figure 27: Wt logo
 
@@ -2192,9 +2180,6 @@ _gcc_cpp11
 _gcov_gcov.pro
 main_gcov.cpp
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 28: Venn diagram of the files uses in this build
 
 #### The Travis file
 
@@ -2311,7 +2296,7 @@ return x ∗ 2;
 
 Release main function The C++ source file used by the normal build is:
 
-[![Travis_logo](/images/TravisCI.png "Travis Continuous Integration (CI)"){: style="width:200px"}](https://travis-ci.org/)
+[![Travis_logo](images/TravisCI.png "Travis Continuous Integration (CI)"){: style="width:200px"}](https://travis-ci.org/)
 
 Figure 29: The application
 
@@ -2686,9 +2671,6 @@ main_test.cpp
 my_function_test.cpp
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 30: Venn diagram of the files uses in this build
 
 Both of these are compiled both in release and debug mode.
 
@@ -3261,9 +3243,6 @@ do_magic_r.R
 test − do_magic.R
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 31: Venn diagram of the files uses in this build
 
 #### C++ and R: the C++ function
 
@@ -4022,9 +4001,6 @@ main_test.cpp
 my_function_test.cpp
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 32: Venn diagram of the files uses in this build
 
 Both of these are compiled both in release and debug mode.
 
@@ -4261,9 +4237,6 @@ _gcov_gcov.pro
 main_gcov.cpp
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 33: Venn diagram of the files uses in this build
 
 #### The Travis file
 
@@ -4443,9 +4416,6 @@ main_test.cpp
 my_function_test.cpp
 ```
 
-![Tag](image.png "Description"){: style="height=150px"}
-
-Figure 34: Venn diagram of the files uses in this build
 
 Both of these are compiled both in release and debug mode.
 
